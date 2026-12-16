@@ -1,0 +1,38 @@
+
+{
+  "college": {
+    "name": "Green Valley Institute of Technology",
+    "location": "Pune, Maharashtra",
+    "courses": [
+      "Artificial Intelligence",
+      "Computer Engineering",
+      "Data Science",
+      "Information Technology"
+    ],
+    "timings": "9:00 AM to 4:00 PM",
+    "library": "Open from 9:00 AM to 5:00 PM",
+    "admission": "Admissions are based on eligibility and applicable admission procedures."
+  },
+  "faqs": [
+    {
+      "question": "What courses are available?",
+      "answer": "The college offers Artificial Intelligence, Computer Engineering, Data Science and Information Technology."
+    },
+    {
+      "question": "What are the college timings?",
+      "answer": "College timings are 9:00 AM to 4:00 PM."
+    },
+    {
+      "question": "What are the library timings?",
+      "answer": "The library is open from 9:00 AM to 5:00 PM."
+    },
+    {
+      "question": "Where is the college located?",
+      "answer": "Green Valley Institute of Technology is located in Pune, Maharashtra."
+    },
+    {
+      "question": "How can I get admission?",
+      "answer": "Admission depends on eligibility and the applicable admission procedures."
+    }
+  ]
+}
